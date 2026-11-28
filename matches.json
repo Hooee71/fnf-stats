@@ -7161,6 +7161,268 @@
       "Source": "addon",
       "ExternalId": "Sackpuncher-Sargeras/20261127-203216-2442",
       "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "607254d5-3571-d162-d443-50f5174151e2",
+      "PlayedAt": "2026-11-27T20:42:05-05:00",
+      "Won": true,
+      "Map": "Enigma Crucible",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 6126499,
+          "Healing": 471555,
+          "Rating": 2004
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1009811,
+          "Healing": 4853229,
+          "Rating": 2004
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Hunter",
+          "Spec": "Marksmanship",
+          "Name": "Julez-Farstriders",
+          "Damage": 5002793,
+          "Healing": 110691,
+          "Rating": 1768
+        },
+        {
+          "Class": "Paladin",
+          "Spec": "Holy",
+          "Name": "Faith-ThoriumBrotherhood",
+          "Damage": 645374,
+          "Healing": 5590664,
+          "Rating": 1768
+        }
+      ],
+      "RatingAfter": 2014,
+      "RatingChange": 10,
+      "DurationSeconds": 118,
+      "OurMmr": 1973,
+      "EnemyMmr": 1932,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261127-203938-4197",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "483589b6-8d3c-c0ad-041f-5133835612ce",
+      "PlayedAt": "2026-11-27T20:53:41-05:00",
+      "Won": false,
+      "Map": "Dalaran Sewers",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 18252487,
+          "Healing": 4645012,
+          "Rating": 2014
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 4092713,
+          "Healing": 19558828,
+          "Rating": 2014
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Warlock",
+          "Spec": "Destruction",
+          "Name": "S\u00F6ulst\u00F6ner-Tichondrius",
+          "Damage": 23376171,
+          "Healing": 3513394,
+          "Rating": 1795
+        },
+        {
+          "Class": "Druid",
+          "Spec": "Restoration",
+          "Name": "Slimy-Lothar",
+          "Damage": 3037000,
+          "Healing": 19747454,
+          "Rating": 2061
+        }
+      ],
+      "RatingAfter": 2004,
+      "RatingChange": -10,
+      "DurationSeconds": 355,
+      "DampeningPct": 76,
+      "OurMmr": 2015,
+      "EnemyMmr": 2061,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261127-204646-8873",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "c55fc06e-2fa1-72fb-ef51-1187fc6630aa",
+      "PlayedAt": "2026-11-27T20:59:01-05:00",
+      "Won": true,
+      "Map": "Ruins of Lordaeron",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 4292781,
+          "Healing": 338552,
+          "Rating": 2004
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1372367,
+          "Healing": 3485049,
+          "Rating": 2004
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Druid",
+          "Spec": "Balance",
+          "Name": "Mmrroot-Kel\u0027Thuzad",
+          "Damage": 3566685,
+          "Healing": 961978,
+          "Rating": 1896
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Holy",
+          "Name": "Nmmoinn-Frostmourne",
+          "Damage": 241736,
+          "Healing": 2406598,
+          "Rating": 1845
+        }
+      ],
+      "RatingAfter": 2016,
+      "RatingChange": 12,
+      "DurationSeconds": 74,
+      "OurMmr": 1974,
+      "EnemyMmr": 2009,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261127-205648-2542",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "49461880-e1b7-96b2-b792-6a505f22920a",
+      "PlayedAt": "2026-11-27T21:08:54-05:00",
+      "Won": false,
+      "Map": "Empyrean Domain",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 11875402,
+          "Healing": 2592144,
+          "Rating": 2016
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 2799992,
+          "Healing": 13107547,
+          "Rating": 2016
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Monk",
+          "Spec": "Windwalker",
+          "Name": "Presso-Tichondrius",
+          "Damage": 17202423,
+          "Healing": 567437,
+          "Rating": 1616
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Holy",
+          "Name": "Swordfish-Trollbane",
+          "Damage": 685452,
+          "Healing": 14025603,
+          "Rating": 1874
+        }
+      ],
+      "RatingAfter": 2004,
+      "RatingChange": -12,
+      "DurationSeconds": 308,
+      "DampeningPct": 51,
+      "OurMmr": 2027,
+      "EnemyMmr": 2006,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261127-210248-5957",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "6ff9bbe8-504d-0724-d64b-10daded86260",
+      "PlayedAt": "2026-11-27T21:18:48-05:00",
+      "Won": true,
+      "Map": "The Robodrome",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 16397015,
+          "Healing": 2038323,
+          "Rating": 2004
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 3580526,
+          "Healing": 13295725,
+          "Rating": 2004
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Warrior",
+          "Spec": "Arms",
+          "Name": "Mwarrior-Tichondrius",
+          "Damage": 12821260,
+          "Healing": 1030911,
+          "Rating": 1611
+        },
+        {
+          "Class": "Paladin",
+          "Spec": "Holy",
+          "Name": "Ceimax-Tichondrius",
+          "Damage": 2544272,
+          "Healing": 16237365,
+          "Rating": 1659
+        }
+      ],
+      "RatingAfter": 2015,
+      "RatingChange": 11,
+      "DurationSeconds": 372,
+      "OurMmr": 1976,
+      "EnemyMmr": 1977,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261127-211136-5112",
+      "RecordedBy": "Sackpuncher-Sargeras"
     }
   ]
 }
