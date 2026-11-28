@@ -7057,6 +7057,110 @@
       "Source": "addon",
       "ExternalId": "Sackpuncher-Sargeras/20261127-201602-5715",
       "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "5a2d6ab8-c7f9-49ca-6e01-07c4b4e7b4cc",
+      "PlayedAt": "2026-11-27T20:25:45-05:00",
+      "Won": false,
+      "Map": "Cage of Carnage",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 6380781,
+          "Healing": 2522428,
+          "Rating": 2024
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 443647,
+          "Healing": 8709917,
+          "Rating": 2024
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Hunter",
+          "Spec": "Marksmanship",
+          "Name": "Thugnif\u00EFcent-Arthas",
+          "Damage": 7755711,
+          "Healing": 592583,
+          "Rating": 1736
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Fatalimit-Tichondrius",
+          "Damage": 5226755,
+          "Healing": 6267502,
+          "Rating": 1846
+        }
+      ],
+      "RatingAfter": 2014,
+      "RatingChange": -10,
+      "DurationSeconds": 143,
+      "OurMmr": 2060,
+      "EnemyMmr": 2070,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261127-202222-9862",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "5294bc39-119b-b182-e20e-d4d803d8a8f0",
+      "PlayedAt": "2026-11-27T20:36:55-05:00",
+      "Won": false,
+      "Map": "Cage of Carnage",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 11231180,
+          "Healing": 2285502,
+          "Rating": 2014
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1495018,
+          "Healing": 8522661,
+          "Rating": 2014
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Hunter",
+          "Spec": "Marksmanship",
+          "Name": "J\u00E1yhunter-Ragnaros",
+          "Damage": 10907170,
+          "Healing": 910451,
+          "Rating": 1647
+        },
+        {
+          "Class": "Shaman",
+          "Spec": "Restoration",
+          "Name": "Uwindfury-Quel\u0027Thalas",
+          "Damage": 1181919,
+          "Healing": 11255266,
+          "Rating": 1056
+        }
+      ],
+      "RatingAfter": 2004,
+      "RatingChange": -10,
+      "DurationSeconds": 220,
+      "OurMmr": 2013,
+      "EnemyMmr": 2063,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261127-203216-2442",
+      "RecordedBy": "Sackpuncher-Sargeras"
     }
   ]
 }
