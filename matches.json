@@ -7005,6 +7005,58 @@
       "Source": "addon",
       "ExternalId": "Jackbag-Sargeras/20261120-215639-6695",
       "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "2effb140-4b91-ae04-7a1c-92fd6d9f4d93",
+      "PlayedAt": "2026-11-27T20:19:25-05:00",
+      "Won": false,
+      "Map": "Cage of Carnage",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 6565254,
+          "Healing": 3127409,
+          "Rating": 2025
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1052339,
+          "Healing": 7705448,
+          "Rating": 2025
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Warlock",
+          "Spec": "Affliction",
+          "Name": "Krixxer-Area52",
+          "Damage": 9875365,
+          "Healing": 2358752,
+          "Rating": 288
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Outoftheblu-Khaz\u0027goroth",
+          "Damage": 2338552,
+          "Healing": 5531352,
+          "Rating": 2129
+        }
+      ],
+      "RatingAfter": 2024,
+      "RatingChange": -1,
+      "DurationSeconds": 143,
+      "OurMmr": 2067,
+      "EnemyMmr": 2523,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261127-201602-5715",
+      "RecordedBy": "Sackpuncher-Sargeras"
     }
   ]
 }
