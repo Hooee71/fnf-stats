@@ -7423,6 +7423,58 @@
       "Source": "addon",
       "ExternalId": "Sackpuncher-Sargeras/20261127-211136-5112",
       "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "8a64fe73-fd36-9d02-e770-27fb7aebc1a6",
+      "PlayedAt": "2026-11-27T21:25:25-05:00",
+      "Won": true,
+      "Map": "The Robodrome",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 10395880,
+          "Healing": 1871835,
+          "Rating": 2015
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1672451,
+          "Healing": 8296100,
+          "Rating": 2015
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Saantitoo-Ragnaros",
+          "Damage": 7873734,
+          "Healing": 1279910,
+          "Rating": 960
+        },
+        {
+          "Class": "Evoker",
+          "Spec": "Preservation",
+          "Name": "Rj-Akama",
+          "Damage": 2313408,
+          "Healing": 8609403,
+          "Rating": 1539
+        }
+      ],
+      "RatingAfter": 2027,
+      "RatingChange": 12,
+      "DurationSeconds": 160,
+      "OurMmr": 2024,
+      "EnemyMmr": 2024,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261127-212145-8991",
+      "RecordedBy": "Sackpuncher-Sargeras"
     }
   ]
 }
