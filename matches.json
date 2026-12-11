@@ -9514,6 +9514,424 @@
       "Source": "addon",
       "ExternalId": "Sackpuncher-Sargeras/20261210-201546-4629",
       "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "fcd38f4b-6c51-8e47-afbb-8076402c4d34",
+      "PlayedAt": "2026-12-10T20:31:56-05:00",
+      "Won": false,
+      "Map": "The Robodrome",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 11706104,
+          "Healing": 2913842,
+          "Rating": 2114
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1606391,
+          "Healing": 10674543,
+          "Rating": 2114
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Wh\u00EFt\u00EB\u00EB-Ragnaros",
+          "Damage": 11059548,
+          "Healing": 1535150,
+          "Rating": 1566
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "G\u00EDnebr\u00E1-Quel\u0027Thalas",
+          "Damage": 3894354,
+          "Healing": 11079454,
+          "Rating": 1528
+        }
+      ],
+      "RatingAfter": 2104,
+      "RatingChange": -10,
+      "DurationSeconds": 225,
+      "OurMmr": 2218,
+      "EnemyMmr": 2174,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261210-202712-3892",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "b184f236-6d13-53d6-8b0d-e99854166274",
+      "PlayedAt": "2026-12-10T20:39:00-05:00",
+      "Won": true,
+      "Map": "Hook Point",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 3343265,
+          "Healing": 1046278,
+          "Rating": 2104
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1019275,
+          "Healing": 4646886,
+          "Rating": 2104
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "G\u00EDnebr\u00E1-Quel\u0027Thalas",
+          "Damage": 1058616,
+          "Healing": 2919909,
+          "Rating": 1552
+        },
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Wh\u00EFt\u00EB\u00EB-Ragnaros",
+          "Damage": 4631392,
+          "Healing": 245985,
+          "Rating": 1589
+        }
+      ],
+      "RatingAfter": 2119,
+      "RatingChange": 15,
+      "DurationSeconds": 65,
+      "OurMmr": 2163,
+      "EnemyMmr": 2188,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261210-203701-3011",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "3bbd4bd2-5595-d09e-fe58-a33dbb8b5a41",
+      "PlayedAt": "2026-12-10T20:53:47-05:00",
+      "Won": false,
+      "Map": "Maldraxxus Coliseum",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 7048495,
+          "Healing": 2477840,
+          "Rating": 2119
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 880596,
+          "Healing": 12537173,
+          "Rating": 2119
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Akn\u00EEghtsfury-Mannoroth",
+          "Damage": 14079999,
+          "Healing": 429886,
+          "Rating": 2107
+        },
+        {
+          "Class": "Shaman",
+          "Spec": "Restoration",
+          "Name": "Lonilu-Doomhammer",
+          "Damage": 3096323,
+          "Healing": 7380105,
+          "Rating": 1751
+        }
+      ],
+      "RatingAfter": 2110,
+      "RatingChange": -9,
+      "DurationSeconds": 193,
+      "DampeningPct": 60,
+      "OurMmr": 2215,
+      "EnemyMmr": 2202,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261210-204937-6473",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "46a8eb6a-b727-8d80-370c-63c764b6dff7",
+      "PlayedAt": "2026-12-10T21:05:42-05:00",
+      "Won": false,
+      "Map": "The Robodrome",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 6694198,
+          "Healing": 2300926,
+          "Rating": 2110
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1642749,
+          "Healing": 10611848,
+          "Rating": 2110
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Warrior",
+          "Spec": "Arms",
+          "Name": "Giveupp-Zul\u0027jin",
+          "Damage": 11196622,
+          "Healing": 1512446,
+          "Rating": 1918
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Biggah-Zul\u0027jin",
+          "Damage": 3838909,
+          "Healing": 6814810,
+          "Rating": 1885
+        }
+      ],
+      "RatingAfter": 2100,
+      "RatingChange": -10,
+      "DurationSeconds": 145,
+      "DampeningPct": 35,
+      "OurMmr": 2165,
+      "EnemyMmr": 2157,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261210-210220-5337",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "f4558e2a-5fdc-dc0b-3919-5326c05bb27f",
+      "PlayedAt": "2026-12-10T21:13:59-05:00",
+      "Won": true,
+      "Map": "The Tiger\u0027s Peak",
+      "OurTeam": [
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 2312145,
+          "Healing": 6058689,
+          "Rating": 2100
+        },
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 11662213,
+          "Healing": 1729918,
+          "Rating": 2100
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Shaman",
+          "Spec": "Restoration",
+          "Name": "Adahe-Blackrock",
+          "Damage": 30689,
+          "Healing": 11236791,
+          "Rating": 1702
+        },
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Missf\u00EDre-Blackrock",
+          "Damage": 7770530,
+          "Healing": 261308,
+          "Rating": 1787
+        }
+      ],
+      "RatingAfter": 2112,
+      "RatingChange": 12,
+      "DurationSeconds": 174,
+      "OurMmr": 2116,
+      "EnemyMmr": 2100,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261210-211005-1842",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "3f7f4821-626f-549e-75dc-1e421320a289",
+      "PlayedAt": "2026-12-10T21:22:33-05:00",
+      "Won": true,
+      "Map": "Cage of Carnage",
+      "OurTeam": [
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1015862,
+          "Healing": 5621337,
+          "Rating": 2112
+        },
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 3842423,
+          "Healing": 2410483,
+          "Rating": 2112
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Mage",
+          "Spec": "Fire",
+          "Name": "Greendaddy-Arthas",
+          "Damage": 3247858,
+          "Healing": 1835474,
+          "Rating": 1717
+        },
+        {
+          "Class": "Rogue",
+          "Spec": "Assassination",
+          "Name": "Snobbish-Tichondrius",
+          "Damage": 5027630,
+          "Healing": 835779,
+          "Rating": 2061
+        }
+      ],
+      "RatingAfter": 2126,
+      "RatingChange": 14,
+      "DurationSeconds": 153,
+      "OurMmr": 2162,
+      "EnemyMmr": 2169,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261210-211901-5318",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "ad6a6af6-be60-5708-f057-71c448d945f4",
+      "PlayedAt": "2026-12-10T21:30:08-05:00",
+      "Won": true,
+      "Map": "Ashamane\u0027s Fall",
+      "OurTeam": [
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 2162784,
+          "Healing": 12016030,
+          "Rating": 2126
+        },
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 8384186,
+          "Healing": 2271850,
+          "Rating": 2126
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Biggah-Zul\u0027jin",
+          "Damage": 2611646,
+          "Healing": 7443707,
+          "Rating": 1940
+        },
+        {
+          "Class": "Warrior",
+          "Spec": "Arms",
+          "Name": "Giveupp-Zul\u0027jin",
+          "Damage": 11894404,
+          "Healing": 1008802,
+          "Rating": 1970
+        }
+      ],
+      "RatingAfter": 2140,
+      "RatingChange": 14,
+      "DurationSeconds": 156,
+      "OurMmr": 2211,
+      "EnemyMmr": 2186,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261210-212637-9900",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "03f05384-dd4c-1605-ead8-ff23db677d56",
+      "PlayedAt": "2026-12-10T21:38:35-05:00",
+      "Won": true,
+      "Map": "Tol\u0027Viron Arena",
+      "OurTeam": [
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1482179,
+          "Healing": 6989500,
+          "Rating": 2140
+        },
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 6305606,
+          "Healing": 1931925,
+          "Rating": 2140
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Youken-Daggerspine",
+          "Damage": 3049484,
+          "Healing": 5255252,
+          "Rating": 1435
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Windwalker",
+          "Name": "Bolesaw-Zul\u0027jin",
+          "Damage": 6708956,
+          "Healing": 620542,
+          "Rating": 2097
+        }
+      ],
+      "RatingAfter": 2155,
+      "RatingChange": 15,
+      "DurationSeconds": 148,
+      "OurMmr": 2255,
+      "EnemyMmr": 2215,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261210-213523-4426",
+      "RecordedBy": "Sackpuncher-Sargeras"
     }
   ]
 }
