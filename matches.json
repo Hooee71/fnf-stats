@@ -9462,6 +9462,58 @@
       "Source": "addon",
       "ExternalId": "Jackbag-Sargeras/20261204-215926-9770",
       "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "cc527472-8e9a-dac1-0772-72a69dd99e77",
+      "PlayedAt": "2026-12-10T20:22:10-05:00",
+      "Won": false,
+      "Map": "Nagrand Arena",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 18460270,
+          "Healing": 3499293,
+          "Rating": 2114
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 2972825,
+          "Healing": 11463167,
+          "Rating": 2114
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Hunter",
+          "Spec": "Marksmanship",
+          "Name": "Bustinatem-Illidan",
+          "Damage": 15910595,
+          "Healing": 2261777,
+          "Rating": 2278
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Holy",
+          "Name": "Priestholmes-Nazgrel",
+          "Damage": 427463,
+          "Healing": 18469658,
+          "Rating": 2145
+        }
+      ],
+      "RatingAfter": 2114,
+      "RatingChange": 0,
+      "DurationSeconds": 329,
+      "OurMmr": 2269,
+      "EnemyMmr": 2250,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261210-201546-4629",
+      "RecordedBy": "Sackpuncher-Sargeras"
     }
   ]
 }
