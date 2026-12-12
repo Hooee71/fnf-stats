@@ -9932,6 +9932,111 @@
       "Source": "addon",
       "ExternalId": "Sackpuncher-Sargeras/20261210-213523-4426",
       "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "4d88dc72-93ba-f3f7-83f6-8b6998c034ff",
+      "PlayedAt": "2026-12-11T20:21:34-05:00",
+      "Won": false,
+      "Map": "Black Rook Hold Arena",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 13109869,
+          "Healing": 3647324,
+          "Rating": 2155
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1418401,
+          "Healing": 11056929,
+          "Rating": 2155
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Mage",
+          "Spec": "Frost",
+          "Name": "Elburst-Ragnaros",
+          "Damage": 14062983,
+          "Healing": 1412131,
+          "Rating": 1601
+        },
+        {
+          "Class": "Paladin",
+          "Spec": "Holy",
+          "Name": "Neoux-Ragnaros",
+          "Damage": 2701095,
+          "Healing": 12937022,
+          "Rating": 2043
+        }
+      ],
+      "RatingAfter": 2152,
+      "RatingChange": -3,
+      "DurationSeconds": 274,
+      "OurMmr": 2301,
+      "EnemyMmr": 2293,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261211-201604-7275",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "b205e78c-a1c0-9282-1712-884eb4259ef6",
+      "PlayedAt": "2026-12-11T20:30:37-05:00",
+      "Won": false,
+      "Map": "Enigma Crucible",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 7381672,
+          "Healing": 1393956,
+          "Rating": 2152
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1995138,
+          "Healing": 7281795,
+          "Rating": 2152
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Demon Hunter",
+          "Spec": "Havoc",
+          "Name": "S\u00E5vagedaddy-Eitrigg",
+          "Damage": 9145340,
+          "Healing": 1233632,
+          "Rating": 1903
+        },
+        {
+          "Class": "Shaman",
+          "Spec": "Restoration",
+          "Name": "Blacknwack-Tichondrius",
+          "Damage": 1676312,
+          "Healing": 7896921,
+          "Rating": 384
+        }
+      ],
+      "RatingAfter": 2151,
+      "RatingChange": -1,
+      "DurationSeconds": 132,
+      "DampeningPct": 33,
+      "OurMmr": 2252,
+      "EnemyMmr": 2634,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261211-202728-1075",
+      "RecordedBy": "Sackpuncher-Sargeras"
     }
   ]
 }
