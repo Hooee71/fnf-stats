@@ -10037,6 +10037,59 @@
       "Source": "addon",
       "ExternalId": "Sackpuncher-Sargeras/20261211-202728-1075",
       "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "9e4e94d7-6779-880a-958d-bc00d0c6aa93",
+      "PlayedAt": "2026-12-11T20:37:52-05:00",
+      "Won": false,
+      "Map": "Black Rook Hold Arena",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 5043854,
+          "Healing": 2372339,
+          "Rating": 2151
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1076415,
+          "Healing": 6451016,
+          "Rating": 2151
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Warrior",
+          "Spec": "Arms",
+          "Name": "Luckyv\u00EEcky-Tichondrius",
+          "Damage": 8343304,
+          "Healing": 282280,
+          "Rating": 768
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Sinchonbr\u00E9w-Tichondrius",
+          "Damage": 2634847,
+          "Healing": 5860557,
+          "Rating": 1746
+        }
+      ],
+      "RatingAfter": 2144,
+      "RatingChange": -7,
+      "DurationSeconds": 107,
+      "DampeningPct": 31,
+      "OurMmr": 2244,
+      "EnemyMmr": 2307,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261211-203505-2942",
+      "RecordedBy": "Sackpuncher-Sargeras"
     }
   ]
 }
