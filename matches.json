@@ -10668,6 +10668,111 @@
       "Source": "addon",
       "ExternalId": "Jackbag-Sargeras/20261211-214103-2323",
       "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "35ca9782-a086-176e-6174-896f59d98b37",
+      "PlayedAt": "2026-12-11T21:52:42-05:00",
+      "Won": false,
+      "Map": "Mugambala",
+      "OurTeam": [
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Balbgheels",
+          "Damage": 3644476,
+          "Healing": 12908064,
+          "Rating": 1982
+        },
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Jackbag",
+          "Damage": 11952339,
+          "Healing": 1424566,
+          "Rating": 1982
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Linnyy-Zul\u0027jin",
+          "Damage": 12032002,
+          "Healing": 557417,
+          "Rating": 2008
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Tendiesndew-Zul\u0027jin",
+          "Damage": 3692538,
+          "Healing": 15022918,
+          "Rating": 2008
+        }
+      ],
+      "RatingAfter": 1972,
+      "RatingChange": -10,
+      "DurationSeconds": 286,
+      "DampeningPct": 69,
+      "OurMmr": 2024,
+      "EnemyMmr": 2042,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Jackbag-Sargeras/20261211-214703-9601",
+      "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "f44ca93f-393e-5101-7b39-ad83c691a962",
+      "PlayedAt": "2026-12-11T21:58:59-05:00",
+      "Won": true,
+      "Map": "Ashamane\u0027s Fall",
+      "OurTeam": [
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Jackbag",
+          "Damage": 13162042,
+          "Healing": 55670,
+          "Rating": 1972
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Balbgheels",
+          "Damage": 3712395,
+          "Healing": 12000842,
+          "Rating": 1972
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Hunter",
+          "Spec": "Survival",
+          "Name": "Howlnquiver-Blackrock",
+          "Damage": 8104553,
+          "Healing": 462027,
+          "Rating": 480
+        },
+        {
+          "Class": "Evoker",
+          "Spec": "Preservation",
+          "Name": "Falkore-Blackrock",
+          "Damage": 3951610,
+          "Healing": 14014441,
+          "Rating": 2160
+        }
+      ],
+      "RatingAfter": 1991,
+      "RatingChange": 19,
+      "DurationSeconds": 253,
+      "OurMmr": 1979,
+      "EnemyMmr": 2200,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Jackbag-Sargeras/20261211-215350-5362",
+      "RecordedBy": "Jackbag-Sargeras"
     }
   ]
 }
