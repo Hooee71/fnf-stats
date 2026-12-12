@@ -10090,6 +10090,111 @@
       "Source": "addon",
       "ExternalId": "Sackpuncher-Sargeras/20261211-203505-2942",
       "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "1bcd68c6-cc53-4ca8-b21d-097d08f8b1c3",
+      "PlayedAt": "2026-12-11T20:47:03-05:00",
+      "Won": false,
+      "Map": "Tol\u0027Viron Arena",
+      "OurTeam": [
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Balbgheels",
+          "Damage": 1506971,
+          "Healing": 6902292,
+          "Rating": 1944
+        },
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Jackbag",
+          "Damage": 6796734,
+          "Healing": 511259,
+          "Rating": 1944
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Warrior",
+          "Spec": "Fury",
+          "Name": "Suelwar-Stormrage",
+          "Damage": 7346524,
+          "Healing": 620227,
+          "Rating": 1640
+        },
+        {
+          "Class": "Shaman",
+          "Spec": "Restoration",
+          "Name": "Fallinz-Tichondrius",
+          "Damage": 1610929,
+          "Healing": 7434425,
+          "Rating": 1342
+        }
+      ],
+      "RatingAfter": 1938,
+      "RatingChange": -6,
+      "DurationSeconds": 157,
+      "DampeningPct": 56,
+      "OurMmr": 2073,
+      "EnemyMmr": 2121,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Jackbag-Sargeras/20261211-204327-2763",
+      "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "b25b20ad-f84f-ae55-0f4b-207ff9349433",
+      "PlayedAt": "2026-12-11T20:51:41-05:00",
+      "Won": true,
+      "Map": "Tol\u0027Viron Arena",
+      "OurTeam": [
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Jackbag",
+          "Damage": 5903767,
+          "Healing": 420507,
+          "Rating": 1938
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Balbgheels",
+          "Damage": 1306272,
+          "Healing": 6580564,
+          "Rating": 1938
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Druid",
+          "Spec": "Feral",
+          "Name": "Grazro-Sen\u0027jin",
+          "Damage": 6695404,
+          "Healing": 836790,
+          "Rating": 2009
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Priestbwitu-Illidan",
+          "Damage": 484933,
+          "Healing": 4924386,
+          "Rating": 1056
+        }
+      ],
+      "RatingAfter": 1953,
+      "RatingChange": 15,
+      "DurationSeconds": 126,
+      "OurMmr": 2032,
+      "EnemyMmr": 2028,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Jackbag-Sargeras/20261211-204836-7371",
+      "RecordedBy": "Jackbag-Sargeras"
     }
   ]
 }
