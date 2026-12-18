@@ -10773,6 +10773,321 @@
       "Source": "addon",
       "ExternalId": "Jackbag-Sargeras/20261211-215350-5362",
       "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "15a885b3-7a4e-3001-9741-fa50c0c0260e",
+      "PlayedAt": "2026-12-17T20:28:55-05:00",
+      "Won": false,
+      "Map": "Nokhudon Proving Grounds",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 12319105,
+          "Healing": 3205904,
+          "Rating": 2144
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1189754,
+          "Healing": 9962559,
+          "Rating": 2144
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Hunter",
+          "Spec": "Marksmanship",
+          "Name": "Chaotikkz-Kel\u0027Thuzad",
+          "Damage": 11936173,
+          "Healing": 1226191,
+          "Rating": 1612
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Holy",
+          "Name": "Ihealsyou-Shu\u0027halo",
+          "Damage": 2817125,
+          "Healing": 11967253,
+          "Rating": 2208
+        }
+      ],
+      "RatingAfter": 2136,
+      "RatingChange": -8,
+      "DurationSeconds": 212,
+      "OurMmr": 2231,
+      "EnemyMmr": 2261,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261217-202423-9648",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "9c84c1ae-0901-9084-8d70-9d10d4d8a9bf",
+      "PlayedAt": "2026-12-17T20:36:02-05:00",
+      "Won": false,
+      "Map": "The Tiger\u0027s Peak",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 5814311,
+          "Healing": 2943108,
+          "Rating": 2136
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1972738,
+          "Healing": 8417201,
+          "Rating": 2136
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Warlock",
+          "Spec": "Destruction",
+          "Name": "Locknutzz",
+          "Damage": 11396546,
+          "Healing": 1150338,
+          "Rating": 2137
+        },
+        {
+          "Class": "Druid",
+          "Spec": "Restoration",
+          "Name": "Kaisuh-GrizzlyHills",
+          "Damage": 1402106,
+          "Healing": 6899738,
+          "Rating": 2149
+        }
+      ],
+      "RatingAfter": 2126,
+      "RatingChange": -10,
+      "DurationSeconds": 187,
+      "OurMmr": 2187,
+      "EnemyMmr": 2195,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261217-203156-6207",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "d6d6eeaa-5d09-5c3c-d4a8-661463fb027b",
+      "PlayedAt": "2026-12-17T20:45:25-05:00",
+      "Won": true,
+      "Map": "Enigma Crucible",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 4114641,
+          "Healing": 1387171,
+          "Rating": 2126
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1296420,
+          "Healing": 2415885,
+          "Rating": 2126
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Hunter",
+          "Spec": "Marksmanship",
+          "Name": "Chaotikkz-Kel\u0027Thuzad",
+          "Damage": 2525657,
+          "Healing": 0,
+          "Rating": 1635
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Holy",
+          "Name": "Ihealsyou-Shu\u0027halo",
+          "Damage": 1270828,
+          "Healing": 3166330,
+          "Rating": 2200
+        }
+      ],
+      "RatingAfter": 2141,
+      "RatingChange": 15,
+      "DurationSeconds": 100,
+      "OurMmr": 2140,
+      "EnemyMmr": 2202,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261217-204248-6691",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "84000423-f72c-de1f-e12f-5672b616f40b",
+      "PlayedAt": "2026-12-17T20:51:57-05:00",
+      "Won": false,
+      "Map": "Black Rook Hold Arena",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 6456104,
+          "Healing": 2527504,
+          "Rating": 2141
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1492485,
+          "Healing": 7660400,
+          "Rating": 2141
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Warrior",
+          "Spec": "Arms",
+          "Name": "Gio-Duskwood",
+          "Damage": 9581326,
+          "Healing": 784758,
+          "Rating": 1731
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Einbierbitte-Kil\u0027jaeden",
+          "Damage": 2705883,
+          "Healing": 7138957,
+          "Rating": 2015
+        }
+      ],
+      "RatingAfter": 2130,
+      "RatingChange": -11,
+      "DurationSeconds": 123,
+      "DampeningPct": 52,
+      "OurMmr": 2198,
+      "EnemyMmr": 2166,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261217-204854-7398",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "6ad5ab69-a714-c369-4a1a-37612c2bcfac",
+      "PlayedAt": "2026-12-17T20:58:21-05:00",
+      "Won": false,
+      "Map": "The Robodrome",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 5280999,
+          "Healing": 2275977,
+          "Rating": 2130
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 346236,
+          "Healing": 4818272,
+          "Rating": 2130
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Hunter",
+          "Spec": "Marksmanship",
+          "Name": "Rhonexs-Thrall",
+          "Damage": 6454444,
+          "Healing": 871596,
+          "Rating": 1925
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Evel\u00EBn-Azralon",
+          "Damage": 2849431,
+          "Healing": 4844099,
+          "Rating": 2023
+        }
+      ],
+      "RatingAfter": 2118,
+      "RatingChange": -12,
+      "DurationSeconds": 125,
+      "DampeningPct": 53,
+      "OurMmr": 2145,
+      "EnemyMmr": 2132,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261217-205518-3750",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "51ee55f1-a7e2-a21f-a831-1a45c3e9e026",
+      "PlayedAt": "2026-12-17T21:06:23-05:00",
+      "Won": false,
+      "Map": "The Tiger\u0027s Peak",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 16695775,
+          "Healing": 4136926,
+          "Rating": 2118
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1628438,
+          "Healing": 18010784,
+          "Rating": 2118
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Bauschret-Thrall",
+          "Damage": 18723056,
+          "Healing": 1066368,
+          "Rating": 1338
+        },
+        {
+          "Class": "Evoker",
+          "Spec": "Preservation",
+          "Name": "Digna-Thrall",
+          "Damage": 5531532,
+          "Healing": 17209659,
+          "Rating": 1975
+        }
+      ],
+      "RatingAfter": 2104,
+      "RatingChange": -14,
+      "DurationSeconds": 264,
+      "DampeningPct": 67,
+      "OurMmr": 2095,
+      "EnemyMmr": 2060,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261217-210101-2415",
+      "RecordedBy": "Sackpuncher-Sargeras"
     }
   ]
 }
