@@ -11088,6 +11088,110 @@
       "Source": "addon",
       "ExternalId": "Sackpuncher-Sargeras/20261217-210101-2415",
       "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "b6d22fc6-6b7d-5021-6908-23f1fafc7e6d",
+      "PlayedAt": "2026-12-17T21:14:16-05:00",
+      "Won": true,
+      "Map": "Tol\u0027Viron Arena",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 16548948,
+          "Healing": 1055865,
+          "Rating": 2104
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 2475423,
+          "Healing": 12266541,
+          "Rating": 2104
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Katmoss-Tichondrius",
+          "Damage": 11003217,
+          "Healing": 1438190,
+          "Rating": 768
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Galasona-Stormrage",
+          "Damage": 2365368,
+          "Healing": 16485307,
+          "Rating": 1975
+        }
+      ],
+      "RatingAfter": 2117,
+      "RatingChange": 13,
+      "DurationSeconds": 262,
+      "OurMmr": 2042,
+      "EnemyMmr": 2144,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261217-210856-8349",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "9f7ab471-a35c-b52f-45d1-aa06e8f9e54b",
+      "PlayedAt": "2026-12-17T21:22:00-05:00",
+      "Won": true,
+      "Map": "Nokhudon Proving Grounds",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 9279951,
+          "Healing": 1755300,
+          "Rating": 2117
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 2125745,
+          "Healing": 5078356,
+          "Rating": 2117
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Hunter",
+          "Spec": "Marksmanship",
+          "Name": "Bustinatem-Illidan",
+          "Damage": 6330916,
+          "Healing": 1275070,
+          "Rating": 2230
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Holy",
+          "Name": "Spellboundx-Stormrage",
+          "Damage": 659431,
+          "Healing": 8794052,
+          "Rating": 2197
+        }
+      ],
+      "RatingAfter": 2130,
+      "RatingChange": 13,
+      "DurationSeconds": 143,
+      "OurMmr": 2101,
+      "EnemyMmr": 2148,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261217-211841-3344",
+      "RecordedBy": "Sackpuncher-Sargeras"
     }
   ]
 }
