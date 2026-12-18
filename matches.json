@@ -11192,6 +11192,162 @@
       "Source": "addon",
       "ExternalId": "Sackpuncher-Sargeras/20261217-211841-3344",
       "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "012c2aeb-f27b-10dc-8942-1843cd9b0fa8",
+      "PlayedAt": "2026-12-17T21:30:09-05:00",
+      "Won": true,
+      "Map": "Dalaran Sewers",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 11732124,
+          "Healing": 1761046,
+          "Rating": 2130
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 2310101,
+          "Healing": 9069125,
+          "Rating": 2130
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Monk",
+          "Spec": "Windwalker",
+          "Name": "Sh\u00E4\u00FF-Ner\u0027zhul",
+          "Damage": 9731674,
+          "Healing": 438576,
+          "Rating": 2167
+        },
+        {
+          "Class": "Paladin",
+          "Spec": "Holy",
+          "Name": "Nemiki-Ner\u0027zhul",
+          "Damage": 1639004,
+          "Healing": 11508962,
+          "Rating": 2145
+        }
+      ],
+      "RatingAfter": 2142,
+      "RatingChange": 12,
+      "DurationSeconds": 265,
+      "OurMmr": 2156,
+      "EnemyMmr": 2139,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261217-212455-3758",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "21e34dc0-7943-04b9-f79d-41ce21230e5e",
+      "PlayedAt": "2026-12-17T21:39:32-05:00",
+      "Won": false,
+      "Map": "Empyrean Domain",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 11931752,
+          "Healing": 4286561,
+          "Rating": 2142
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 2092948,
+          "Healing": 8941459,
+          "Rating": 2142
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Rogue",
+          "Spec": "Subtlety",
+          "Name": "Behind\u00FC-Mal\u0027Ganis",
+          "Damage": 11600220,
+          "Healing": 2135792,
+          "Rating": 1557
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Cykmw-Azralon",
+          "Damage": 3152496,
+          "Healing": 12111404,
+          "Rating": 1557
+        }
+      ],
+      "RatingAfter": 2133,
+      "RatingChange": -9,
+      "DurationSeconds": 257,
+      "OurMmr": 2202,
+      "EnemyMmr": 2229,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261217-213421-9693",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "8c3d5b33-7167-110b-d5ec-635da479ab70",
+      "PlayedAt": "2026-12-17T22:03:28-05:00",
+      "Won": true,
+      "Map": "Black Rook Hold Arena",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 16167517,
+          "Healing": 1451957,
+          "Rating": 2133
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1582434,
+          "Healing": 10285501,
+          "Rating": 2133
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Hunter",
+          "Spec": "Marksmanship",
+          "Name": "Bustinatem-Illidan",
+          "Damage": 10427302,
+          "Healing": 1425080,
+          "Rating": 2217
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Holy",
+          "Name": "Spellboundx-Stormrage",
+          "Damage": 1297844,
+          "Healing": 14670999,
+          "Rating": 2192
+        }
+      ],
+      "RatingAfter": 2146,
+      "RatingChange": 13,
+      "DurationSeconds": 263,
+      "OurMmr": 2158,
+      "EnemyMmr": 2153,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261217-215808-2079",
+      "RecordedBy": "Sackpuncher-Sargeras"
     }
   ]
 }
