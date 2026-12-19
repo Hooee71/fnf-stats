@@ -11348,6 +11348,690 @@
       "Source": "addon",
       "ExternalId": "Sackpuncher-Sargeras/20261217-215808-2079",
       "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "d0437669-db6a-3a3d-2efb-409e636990bc",
+      "PlayedAt": "2026-12-18T20:26:19-05:00",
+      "Won": true,
+      "Map": "Dalaran Sewers",
+      "OurTeam": [
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Jackbag",
+          "Damage": 7461741,
+          "Healing": 866461,
+          "Rating": 1991
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Balbgheels",
+          "Damage": 1095316,
+          "Healing": 5704199,
+          "Rating": 1991
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Iyanthe-Stormrage",
+          "Damage": 353059,
+          "Healing": 5993367,
+          "Rating": 1920
+        },
+        {
+          "Class": "Death Knight",
+          "Spec": "Unholy",
+          "Name": "Skaazy-Stormrage",
+          "Damage": 6362879,
+          "Healing": 1104582,
+          "Rating": 1912
+        }
+      ],
+      "RatingAfter": 2007,
+      "RatingChange": 16,
+      "DurationSeconds": 142,
+      "OurMmr": 2078,
+      "EnemyMmr": 2106,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Jackbag-Sargeras/20261218-202258-9630",
+      "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "be2c4fcc-e64e-5311-66ca-6a71fa9910cc",
+      "PlayedAt": "2026-12-18T20:31:45-05:00",
+      "Won": true,
+      "Map": "Ruins of Lordaeron",
+      "OurTeam": [
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Balbgheels",
+          "Damage": 1912418,
+          "Healing": 6665718,
+          "Rating": 2007
+        },
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Jackbag",
+          "Damage": 7512131,
+          "Healing": 632831,
+          "Rating": 2007
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Shaman",
+          "Spec": "Restoration",
+          "Name": "Flafs-Proudmoore",
+          "Damage": 313345,
+          "Healing": 6483724,
+          "Rating": 2061
+        },
+        {
+          "Class": "Druid",
+          "Spec": "Feral",
+          "Name": "Ronbearamy-Icecrown",
+          "Damage": 6953701,
+          "Healing": 456908,
+          "Rating": 2069
+        }
+      ],
+      "RatingAfter": 2024,
+      "RatingChange": 17,
+      "DurationSeconds": 145,
+      "OurMmr": 2131,
+      "EnemyMmr": 2177,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Jackbag-Sargeras/20261218-202822-6874",
+      "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "b5f17865-6bdd-0312-0c9f-82aa63afb8fb",
+      "PlayedAt": "2026-12-18T20:39:34-05:00",
+      "Won": false,
+      "Map": "Ruins of Lordaeron",
+      "OurTeam": [
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Balbgheels",
+          "Damage": 2947307,
+          "Healing": 9473287,
+          "Rating": 2024
+        },
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Jackbag",
+          "Damage": 8570449,
+          "Healing": 810822,
+          "Rating": 2024
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Mage",
+          "Spec": "Arcane",
+          "Name": "Icedaddyx-Tichondrius",
+          "Damage": 10548032,
+          "Healing": 1262435,
+          "Rating": 1992
+        },
+        {
+          "Class": "Druid",
+          "Spec": "Restoration",
+          "Name": "Dangerc\u00E4t-Tichondrius",
+          "Damage": 2108840,
+          "Healing": 10173233,
+          "Rating": 2336
+        }
+      ],
+      "RatingAfter": 2024,
+      "RatingChange": 0,
+      "DurationSeconds": 217,
+      "DampeningPct": 62,
+      "OurMmr": 2186,
+      "EnemyMmr": 2185,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Jackbag-Sargeras/20261218-203458-8397",
+      "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "dc8bc148-a72c-c7ce-5d55-80001ca99307",
+      "PlayedAt": "2026-12-18T20:50:32-05:00",
+      "Won": true,
+      "Map": "Empyrean Domain",
+      "OurTeam": [
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Jackbag",
+          "Damage": 6136281,
+          "Healing": 655404,
+          "Rating": 2024
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Balbgheels",
+          "Damage": 929766,
+          "Healing": 6227472,
+          "Rating": 2024
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Warlock",
+          "Spec": "Destruction",
+          "Name": "Indubitably-Aggramar",
+          "Damage": 6322577,
+          "Healing": 1148260,
+          "Rating": 1343
+        },
+        {
+          "Class": "Paladin",
+          "Spec": "Holy",
+          "Name": "Wordofglory-Aggramar",
+          "Damage": 994233,
+          "Healing": 5009539,
+          "Rating": 2101
+        }
+      ],
+      "RatingAfter": 2041,
+      "RatingChange": 17,
+      "DurationSeconds": 129,
+      "OurMmr": 2138,
+      "EnemyMmr": 2173,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Jackbag-Sargeras/20261218-204725-1659",
+      "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "5ff9f56d-6462-490d-59bc-2efb2f992248",
+      "PlayedAt": "2026-12-18T21:01:33-05:00",
+      "Won": false,
+      "Map": "Cage of Carnage",
+      "OurTeam": [
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Balbgheels",
+          "Damage": 3139348,
+          "Healing": 14178689,
+          "Rating": 2041
+        },
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Jackbag",
+          "Damage": 15138069,
+          "Healing": 1084109,
+          "Rating": 2041
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Druid",
+          "Spec": "Feral",
+          "Name": "Ronbearamy-Icecrown",
+          "Damage": 16620015,
+          "Healing": 673621,
+          "Rating": 2081
+        },
+        {
+          "Class": "Shaman",
+          "Spec": "Restoration",
+          "Name": "Flafs-Proudmoore",
+          "Damage": 454717,
+          "Healing": 17345424,
+          "Rating": 2073
+        }
+      ],
+      "RatingAfter": 2041,
+      "RatingChange": 0,
+      "DurationSeconds": 292,
+      "DampeningPct": 69,
+      "OurMmr": 2191,
+      "EnemyMmr": 2177,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Jackbag-Sargeras/20261218-205541-4753",
+      "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "7b8f5b22-5f1b-9a47-698b-2660e81ca137",
+      "PlayedAt": "2026-12-18T21:08:33-05:00",
+      "Won": false,
+      "Map": "Ruins of Lordaeron",
+      "OurTeam": [
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Balbgheels",
+          "Damage": 1931130,
+          "Healing": 6421337,
+          "Rating": 2041
+        },
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Jackbag",
+          "Damage": 7475242,
+          "Healing": 595310,
+          "Rating": 2041
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Warrior",
+          "Spec": "Arms",
+          "Name": "Tboogie-MoonGuard",
+          "Damage": 7214597,
+          "Healing": 1200619,
+          "Rating": 1996
+        },
+        {
+          "Class": "Druid",
+          "Spec": "Restoration",
+          "Name": "Bigfellaa-Tichondrius",
+          "Damage": 704425,
+          "Healing": 8275995,
+          "Rating": 1639
+        }
+      ],
+      "RatingAfter": 2030,
+      "RatingChange": -11,
+      "DurationSeconds": 164,
+      "DampeningPct": 57,
+      "OurMmr": 2141,
+      "EnemyMmr": 2079,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Jackbag-Sargeras/20261218-210457-9666",
+      "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "17a03da1-7873-3a00-0ea2-92e1ce832912",
+      "PlayedAt": "2026-12-18T21:19:59-05:00",
+      "Won": false,
+      "Map": "Empyrean Domain",
+      "OurTeam": [
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Balbgheels",
+          "Damage": 1775840,
+          "Healing": 5042830,
+          "Rating": 2030
+        },
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Jackbag",
+          "Damage": 4604251,
+          "Healing": 466847,
+          "Rating": 2030
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Warrior",
+          "Spec": "Arms",
+          "Name": "Goated-Wildhammer",
+          "Damage": 6064378,
+          "Healing": 1370568,
+          "Rating": 864
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Brielara-Area52",
+          "Damage": 1100995,
+          "Healing": 4944669,
+          "Rating": 1535
+        }
+      ],
+      "RatingAfter": 2020,
+      "RatingChange": -10,
+      "DurationSeconds": 133,
+      "DampeningPct": 54,
+      "OurMmr": 2083,
+      "EnemyMmr": 2102,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Jackbag-Sargeras/20261218-211649-4784",
+      "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "2285dec9-4b47-55ab-aa4a-1066cd3cba4d",
+      "PlayedAt": "2026-12-18T21:25:52-05:00",
+      "Won": false,
+      "Map": "Nokhudon Proving Grounds",
+      "OurTeam": [
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Balbgheels",
+          "Damage": 2258035,
+          "Healing": 5993660,
+          "Rating": 2020
+        },
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Jackbag",
+          "Damage": 7385569,
+          "Healing": 256962,
+          "Rating": 2020
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Warrior",
+          "Spec": "Arms",
+          "Name": "Nerfme-AlteracMountains",
+          "Damage": 6081818,
+          "Healing": 1023438,
+          "Rating": 1682
+        },
+        {
+          "Class": "Evoker",
+          "Spec": "Preservation",
+          "Name": "Vanilagorila-AeriePeak",
+          "Damage": 1389476,
+          "Healing": 7979278,
+          "Rating": 1822
+        }
+      ],
+      "RatingAfter": 2008,
+      "RatingChange": -12,
+      "DurationSeconds": 130,
+      "DampeningPct": 53,
+      "OurMmr": 2038,
+      "EnemyMmr": 2020,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Jackbag-Sargeras/20261218-212258-3757",
+      "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "31ad4644-83e9-2706-6b83-2c436bb5327c",
+      "PlayedAt": "2026-12-18T21:32:43-05:00",
+      "Won": false,
+      "Map": "Nagrand Arena",
+      "OurTeam": [
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Balbgheels",
+          "Damage": 1931842,
+          "Healing": 4599994,
+          "Rating": 2008
+        },
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Jackbag",
+          "Damage": 2296312,
+          "Healing": 270311,
+          "Rating": 2008
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Warrior",
+          "Spec": "Arms",
+          "Name": "Munkjelly-Tichondrius",
+          "Damage": 4672056,
+          "Healing": 373497,
+          "Rating": 960
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Calipas-Area52",
+          "Damage": 2525887,
+          "Healing": 3933022,
+          "Rating": 960
+        }
+      ],
+      "RatingAfter": 1994,
+      "RatingChange": -14,
+      "DurationSeconds": 139,
+      "DampeningPct": 54,
+      "OurMmr": 1987,
+      "EnemyMmr": 1950,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Jackbag-Sargeras/20261218-212925-4661",
+      "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "fe59a544-8693-f77b-1f17-d6425d7f8a8c",
+      "PlayedAt": "2026-12-18T21:42:58-05:00",
+      "Won": false,
+      "Map": "Mugambala",
+      "OurTeam": [
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Balbgheels",
+          "Damage": 572624,
+          "Healing": 2171360,
+          "Rating": 1994
+        },
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Jackbag",
+          "Damage": 2287251,
+          "Healing": 378761,
+          "Rating": 1994
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Druid",
+          "Spec": "Balance",
+          "Name": "Babyfeetx-Illidan",
+          "Damage": 2239158,
+          "Healing": 1747457,
+          "Rating": 1974
+        },
+        {
+          "Class": "Mage",
+          "Spec": "Frost",
+          "Name": "Spookyghost-Illidan",
+          "Damage": 1867011,
+          "Healing": 561812,
+          "Rating": 1958
+        }
+      ],
+      "RatingAfter": 1981,
+      "RatingChange": -13,
+      "DurationSeconds": 83,
+      "DampeningPct": 28,
+      "OurMmr": 1935,
+      "EnemyMmr": 1967,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Jackbag-Sargeras/20261218-214039-4415",
+      "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "f34e6103-538a-5d51-2236-469da6b5990a",
+      "PlayedAt": "2026-12-18T21:48:22-05:00",
+      "Won": false,
+      "Map": "Ruins of Lordaeron",
+      "OurTeam": [
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Jackbag",
+          "Damage": 4093569,
+          "Healing": 260051,
+          "Rating": 1981
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Balbgheels",
+          "Damage": 1972801,
+          "Healing": 3798783,
+          "Rating": 1981
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Rogue",
+          "Spec": "Assassination",
+          "Name": "Brahm-Bonechewer",
+          "Damage": 3470626,
+          "Healing": 690326,
+          "Rating": 1825
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Medogan-Bonechewer",
+          "Damage": 1685713,
+          "Healing": 5138659,
+          "Rating": 1823
+        }
+      ],
+      "RatingAfter": 1967,
+      "RatingChange": -14,
+      "DurationSeconds": 100,
+      "DampeningPct": 50,
+      "OurMmr": 1891,
+      "EnemyMmr": 1931,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Jackbag-Sargeras/20261218-214542-8581",
+      "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "e9b407ba-682a-a48e-02a0-b13cdd546aa7",
+      "PlayedAt": "2026-12-18T21:52:29-05:00",
+      "Won": true,
+      "Map": "Maldraxxus Coliseum",
+      "OurTeam": [
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Jackbag",
+          "Damage": 7993810,
+          "Healing": 871647,
+          "Rating": 1967
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Balbgheels",
+          "Damage": 1208124,
+          "Healing": 8309893,
+          "Rating": 1967
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Death Knight",
+          "Spec": "Unholy",
+          "Name": "Velicio-Firetree",
+          "Damage": 9535815,
+          "Healing": 1599395,
+          "Rating": 576
+        },
+        {
+          "Class": "Druid",
+          "Spec": "Restoration",
+          "Name": "Jherrak-Area52",
+          "Damage": 501147,
+          "Healing": 6074504,
+          "Rating": 1748
+        }
+      ],
+      "RatingAfter": 1981,
+      "RatingChange": 14,
+      "DurationSeconds": 156,
+      "OurMmr": 1849,
+      "EnemyMmr": 2015,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Jackbag-Sargeras/20261218-214924-3290",
+      "RecordedBy": "Jackbag-Sargeras"
+    },
+    {
+      "Id": "57c98a00-a91d-c851-62f6-437b29dd1ca5",
+      "PlayedAt": "2026-12-18T21:57:10-05:00",
+      "Won": true,
+      "Map": "The Tiger\u0027s Peak",
+      "OurTeam": [
+        {
+          "Class": "Hunter",
+          "Spec": "Beast Mastery",
+          "Name": "Jackbag",
+          "Damage": 9822958,
+          "Healing": 330471,
+          "Rating": 1981
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Balbgheels",
+          "Damage": 2331325,
+          "Healing": 6590669,
+          "Rating": 1981
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Hunter",
+          "Spec": "Marksmanship",
+          "Name": "Krosshairz-Illidan",
+          "Damage": 6619885,
+          "Healing": 753596,
+          "Rating": 1718
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Holy",
+          "Name": "H\u00F6ney-Illidan",
+          "Damage": 66955,
+          "Healing": 8880379,
+          "Rating": 1794
+        }
+      ],
+      "RatingAfter": 1990,
+      "RatingChange": 9,
+      "DurationSeconds": 168,
+      "OurMmr": 1919,
+      "EnemyMmr": 1906,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Jackbag-Sargeras/20261218-215322-8590",
+      "RecordedBy": "Jackbag-Sargeras"
     }
   ]
 }
