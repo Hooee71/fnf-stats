@@ -12610,6 +12610,162 @@
       "Source": "addon",
       "ExternalId": "Sackpuncher-Sargeras/20261225-213207-6990",
       "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "f16e3d2a-9c2f-97fe-0bdf-29052148fbdb",
+      "PlayedAt": "2026-12-25T21:47:21-05:00",
+      "Won": true,
+      "Map": "Maldraxxus Coliseum",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 6462287,
+          "Healing": 1390431,
+          "Rating": 2144
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 751252,
+          "Healing": 6118910,
+          "Rating": 2144
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "St\u00F6neblood-MoonGuard",
+          "Damage": 1708696,
+          "Healing": 1195450,
+          "Rating": 1404
+        },
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Tmrockt-MoonGuard",
+          "Damage": 5783713,
+          "Healing": 3876428,
+          "Rating": 1056
+        }
+      ],
+      "RatingAfter": 2158,
+      "RatingChange": 14,
+      "DurationSeconds": 148,
+      "OurMmr": 2215,
+      "EnemyMmr": 2212,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261225-214359-2972",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "28b932e4-5cc0-5365-7c8a-c1906b5261a7",
+      "PlayedAt": "2026-12-25T21:57:39-05:00",
+      "Won": false,
+      "Map": "Nokhudon Proving Grounds",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 10262616,
+          "Healing": 4203343,
+          "Rating": 2158
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 712328,
+          "Healing": 11491005,
+          "Rating": 2158
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "Bublewrap-AzjolNerub",
+          "Damage": 3406020,
+          "Healing": 9018561,
+          "Rating": 1578
+        },
+        {
+          "Class": "Hunter",
+          "Spec": "Marksmanship",
+          "Name": "Bencranklinn-MoonGuard",
+          "Damage": 13676252,
+          "Healing": 1641374,
+          "Rating": 1673
+        }
+      ],
+      "RatingAfter": 2149,
+      "RatingChange": -9,
+      "DurationSeconds": 183,
+      "OurMmr": 2263,
+      "EnemyMmr": 2233,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261225-215338-7882",
+      "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "8e20b672-5603-ba82-388c-f85597ef6da3",
+      "PlayedAt": "2026-12-25T22:10:26-05:00",
+      "Won": true,
+      "Map": "Tol\u0027Viron Arena",
+      "OurTeam": [
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 3043088,
+          "Healing": 13239787,
+          "Rating": 2149
+        },
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 17380588,
+          "Healing": 1463451,
+          "Rating": 2149
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Bubblebuzz-Stormrage",
+          "Damage": 13129884,
+          "Healing": 5803052,
+          "Rating": 2144
+        },
+        {
+          "Class": "Shaman",
+          "Spec": "Restoration",
+          "Name": "Caerwyn-Drakkari",
+          "Damage": 1582804,
+          "Healing": 12419344,
+          "Rating": 1627
+        }
+      ],
+      "RatingAfter": 2164,
+      "RatingChange": 15,
+      "DurationSeconds": 296,
+      "OurMmr": 2210,
+      "EnemyMmr": 2231,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261225-220432-4221",
+      "RecordedBy": "Sackpuncher-Sargeras"
     }
   ]
 }
