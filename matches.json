@@ -12558,6 +12558,58 @@
       "Source": "addon",
       "ExternalId": "Sackpuncher-Sargeras/20261223-221031-3271",
       "RecordedBy": "Sackpuncher-Sargeras"
+    },
+    {
+      "Id": "cead19f1-d530-506c-fe04-8e5a81267724",
+      "PlayedAt": "2026-12-25T21:36:39-05:00",
+      "Won": true,
+      "Map": "Nokhudon Proving Grounds",
+      "OurTeam": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Corpsehmper",
+          "Damage": 11584235,
+          "Healing": 3217450,
+          "Rating": 2129
+        },
+        {
+          "Class": "Monk",
+          "Spec": "Mistweaver",
+          "Name": "Sackpuncher",
+          "Damage": 1192172,
+          "Healing": 13490505,
+          "Rating": 2129
+        }
+      ],
+      "Enemies": [
+        {
+          "Class": "Paladin",
+          "Spec": "Retribution",
+          "Name": "Esky",
+          "Damage": 12619390,
+          "Healing": 4691905,
+          "Rating": 1815
+        },
+        {
+          "Class": "Priest",
+          "Spec": "Discipline",
+          "Name": "V\u00E5nill\u00E5",
+          "Damage": 4562740,
+          "Healing": 7121822,
+          "Rating": 1248
+        }
+      ],
+      "RatingAfter": 2144,
+      "RatingChange": 15,
+      "DurationSeconds": 213,
+      "OurMmr": 2158,
+      "EnemyMmr": 2216,
+      "Tags": [],
+      "Notes": "",
+      "Source": "addon",
+      "ExternalId": "Sackpuncher-Sargeras/20261225-213207-6990",
+      "RecordedBy": "Sackpuncher-Sargeras"
     }
   ]
 }
